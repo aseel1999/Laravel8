@@ -1,0 +1,43 @@
++--------+-----------+------------------------------+---------------------+------------------------------------------------------------+------------+
+| Domain | Method    | URI                          | Name                | Action                                                     | Middleware |
++--------+-----------+------------------------------+---------------------+------------------------------------------------------------+------------+
+|        | GET|HEAD  | /                            |                     | Closure                                                    | web        |
+|        | GET|HEAD  | api/admins                   | admins.index        | App\Http\Controllers\Api\AdminController@index             | api        |
+|        | POST      | api/admins                   | admins.store        | App\Http\Controllers\Api\AdminController@store             | api        |
+|        | GET|HEAD  | api/admins/{admin}           | admins.show         | App\Http\Controllers\Api\AdminController@show              | api        |
+|        | PUT|PATCH | api/admins/{admin}           | admins.update       | App\Http\Controllers\Api\AdminController@update            | api        |
+|        | DELETE    | api/admins/{admin}           | admins.destroy      | App\Http\Controllers\Api\AdminController@destroy           | api        |
+|        | POST      | api/admins/{admin}/roles     |                     | App\Http\Controllers\Api\AdminController@syncRoles         | api        |
+|        | GET|HEAD  | api/all/users                |                     | App\Http\Controllers\Api\UserController@getAllUsers        | api        |
+|        | GET|HEAD  | api/contacts                 | contacts.index      | App\Http\Controllers\Api\ContactController@index           | api        |
+|        | POST      | api/contacts                 | contacts.store      | App\Http\Controllers\Api\ContactController@store           | api        |
+|        | GET|HEAD  | api/contacts/{contact}       | contacts.show       | App\Http\Controllers\Api\ContactController@show            | api        |
+|        | PUT|PATCH | api/contacts/{contact}       | contacts.update     | App\Http\Controllers\Api\ContactController@update          | api        |
+|        | DELETE    | api/contacts/{contact}       | contacts.destroy    | App\Http\Controllers\Api\ContactController@destroy         | api        |
+|        | GET|HEAD  | api/orders                   | orders.index        | App\Http\Controllers\Api\OrderController@index             | api        |
+|        | POST      | api/orders                   | orders.store        | App\Http\Controllers\Api\OrderController@store             | api        |
+|        | GET|HEAD  | api/orders/search/{number}   |                     | App\Http\Controllers\Api\OrderController@search            | api        |
+|        | GET|HEAD  | api/orders/user/{user_id}    |                     | App\Http\Controllers\Api\OrderController@userOrders        | api        |
+|        | GET|HEAD  | api/orders/{order}           | orders.show         | App\Http\Controllers\Api\OrderController@show              | api        |
+|        | PUT|PATCH | api/orders/{order}           | orders.update       | App\Http\Controllers\Api\OrderController@update            | api        |
+|        | DELETE    | api/orders/{order}           | orders.destroy      | App\Http\Controllers\Api\OrderController@destroy           | api        |
+|        | GET|HEAD  | api/permissions              | permissions.index   | App\Http\Controllers\Api\PermissionController@index        | api        |
+|        | POST      | api/permissions              | permissions.store   | App\Http\Controllers\Api\PermissionController@store        | api        |
+|        | GET|HEAD  | api/permissions/{permission} | permissions.show    | App\Http\Controllers\Api\PermissionController@show         | api        |
+|        | PUT|PATCH | api/permissions/{permission} | permissions.update  | App\Http\Controllers\Api\PermissionController@update       | api        |
+|        | DELETE    | api/permissions/{permission} | permissions.destroy | App\Http\Controllers\Api\PermissionController@destroy      | api        |
+|        | GET|HEAD  | api/roles                    | roles.index         | App\Http\Controllers\Api\RoleController@index              | api        |
+|        | POST      | api/roles                    | roles.store         | App\Http\Controllers\Api\RoleController@store              | api        |
+|        | GET|HEAD  | api/roles/{role}             | roles.show          | App\Http\Controllers\Api\RoleController@show               | api        |
+|        | PUT|PATCH | api/roles/{role}             | roles.update        | App\Http\Controllers\Api\RoleController@update             | api        |
+|        | DELETE    | api/roles/{role}             | roles.destroy       | App\Http\Controllers\Api\RoleController@destroy            | api        |
+|        | POST      | api/roles/{role}/permissions |                     | App\Http\Controllers\Api\RoleController@syncPermissions    | api        |
+|        | GET|HEAD  | api/users                    | users.index         | App\Http\Controllers\Api\UserController@index              | api        |
+|        | POST      | api/users                    | users.store         | App\Http\Controllers\Api\UserController@store              | api        |
+|        | GET|HEAD  | api/users/{user}             |                     | App\Http\Controllers\Api\UserController@show               | api        |
+|        | PUT|PATCH | api/users/{user}             | users.update        | App\Http\Controllers\Api\UserController@update             | api        |
+|        | DELETE    | api/users/{user}             | users.destroy       | App\Http\Controllers\Api\UserController@destroy            | api        |
+|        | POST      | api/users/{user}/send-email  |                     | App\Http\Controllers\Api\UserController@sendEmailToUser    | api        |
+|        | GET|HEAD  | api/users/{user}/statistics  |                     | App\Http\Controllers\Api\UserController@userStats          | api        |
+|        | GET|HEAD  | sanctum/csrf-cookie          |                     | Laravel\Sanctum\Http\Controllers\CsrfCookieController@show | web        |
++--------+-----------+------------------------------+---------------------+------------------------------------------------------------+------------+
